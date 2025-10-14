@@ -18,11 +18,26 @@ export default function Welcome() {
                     rel="stylesheet"
                 />
             </Head>
-            <div className="flex min-h-screen flex-col items-center bg-[#FDFDFC] text-[#1b1b18] dark:bg-[#0a0a0a]">
-                <Menu />
-                <Banner />
-                <Motivations />
-                <Details />
+
+            <div className="h-screen overflow-y-auto scroll-smooth snap-y snap-mandatory bg-[#FDFDFC] text-[#1b1b18] dark:bg-[#0a0a0a]">
+                <section className="flex items-center justify-center">
+                    <Menu />
+                </section>
+
+                <section className="snap-start h-screen flex items-center justify-center relative">
+                    <Banner />
+                </section>
+
+                <section className="snap-start h-screen flex items-center justify-center">
+                    <Motivations />
+                </section>
+
+                <section className="snap-start h-screen flex items-center justify-center">
+                    <Details />
+                </section>
+
+                <section className="snap-start h-screen flex items-center justify-center">
+                </section>
             </div>
         </>
     );

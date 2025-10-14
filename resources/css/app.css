@@ -147,7 +147,7 @@
 
 @layer components {
     .glassmorphism {
-        @apply h-full w-full rounded-md border border-gray-100 bg-indigo-400/15 shadow-lg backdrop-blur-md;
+        @apply h-full w-full rounded-md border border-stone-300/10 bg-indigo-400/15 shadow-lg backdrop-blur-md;
     }
 
     .subtitle {

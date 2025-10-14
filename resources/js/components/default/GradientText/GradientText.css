@@ -1,11 +1,11 @@
 .animated-gradient-text {
     position: relative;
-    margin: 0 auto;
+    margin: 0; /* não força centralização */
     display: flex;
     max-width: fit-content;
     flex-direction: row;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-start; /* texto no topo */
+    justify-content: flex-start; /* texto à esquerda */
     border-radius: 1.25rem;
     font-weight: 500;
     backdrop-filter: blur(10px);
