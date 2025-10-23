@@ -4,11 +4,11 @@ import BannerImageBack from '@assets/images/banner-bg-front.svg?react';
 import BannerImageFront from '@assets/images/banner-bg-back.svg?react';
 import GradientText from "@/components/default/GradientText";
 import SplitText from "@/components/default/SplitText";
-import Orb from "@/components/backgrounds/Orb";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import BgVideo from '@assets/videos/dev.mp4';
 import Aurora from "@/components/backgrounds/Aurora";
+import BannerRotator from "./BannerRotator";
+import ScrollDownButton from "./ScrollDownButton";
 
 
 export default function Banner() {
@@ -76,39 +76,10 @@ export default function Banner() {
                             <MoveUpRight className="group-hover:rotate-45 duration-300" />
                         </Button>
                     </div>
-
-                    <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
-                        <p className="animate-bounce text-app-primary">
-                            <ChevronDown />
-                        </p>
-                    </div>
                 </div>
             </div>
 
-            {/* <div className="z-[1]" style={{ width: '100%', height: '600px', position: 'relative' }}>
-                <Orb
-                    hoverIntensity={0.5}
-                    rotateOnHover={true}
-                    hue={0}
-                    forceHoverState={false}
-                />
-            </div> */}
-
-            {/* <Aurora
-                colorStops={["#3A29FF", "#FF94B4", "#FF3232"]}
-                blend={0.5}
-                amplitude={1.0}
-                speed={0.5}
-            /> */}
-
-            <video
-                className="absolute top-0 left-0 w-full h-full object-cover filter saturate-150 brightness-30 opacity-30"
-                src={BgVideo}
-                autoPlay
-                loop
-                muted
-                playsInline
-            ></video>
+            <BannerRotator />
 
             <div className="absolute">
                 <div className="relative w-screen h-screen">
@@ -130,6 +101,10 @@ export default function Banner() {
                         <BannerImageBack className="rotate-180 text-background/80" />
                     </div>
                 </div>
+            </div>
+
+            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 z-20">
+                <ScrollDownButton />
             </div>
         </div>
     )

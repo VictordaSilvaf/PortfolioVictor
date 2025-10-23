@@ -5,6 +5,7 @@ import { Head, Link, usePage } from '@inertiajs/react';
 import Banner from './Banner';
 import Details from './Details';
 import Motivations from './Motivations';
+import Projects from './Projects';
 
 export default function Welcome() {
     const { auth } = usePage<SharedData>().props;
@@ -28,7 +29,7 @@ export default function Welcome() {
                     <Banner />
                 </section>
 
-                <section className="snap-start h-screen flex items-center justify-center">
+                <section id='#section2' className="snap-start h-screen flex items-center justify-center">
                     <Motivations />
                 </section>
 
@@ -37,6 +38,7 @@ export default function Welcome() {
                 </section>
 
                 <section className="snap-start h-screen flex items-center justify-center">
+                    <Projects />
                 </section>
             </div>
         </>

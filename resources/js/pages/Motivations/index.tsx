@@ -27,9 +27,9 @@ export default function Motivations() {
                     <p className="text-primary/70 max-w-md">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Alias mollitia aperiam eaque officia animi, enim, odit recusandae, tenetur commodi perferendis similique earum corporis harum excepturi maxime voluptate totam! Excepturi, cupiditate?</p>
                 </div>
                 <div className="flex flex-col flex-1 gap-5">
-                    <Card title="Qualidade" description="Buscamos a excelência em tudo o que fazemos." />
-                    <Card title="Inovação" description="Fomentamos a criatividade e a busca por novas soluções." />
-                    <Card title="Desempenho" description="Otimizamos nossos processos para resultados superiores." />
+                    <Card title="Qualidade" subtitle="Buscamos a excelência em tudo o que fazemos." description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatibus." />
+                    <Card title="Inovação" subtitle="Fomentamos a criatividade e a busca por novas soluções." description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatibus." />
+                    <Card title="Desempenho" subtitle="Otimizamos nossos processos para resultados superiores." description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatibus." />
                 </div>
             </div>
         </div>
